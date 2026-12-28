@@ -26,17 +26,20 @@ The notebooks were written for Google Colab and expect the dataset folders `orig
 
 ## Dataset
 
-The dataset is not stored in this repository because of its size. It is available from the original release:
+The images are published separately because of their size:
 
-- [Google Drive folder](https://drive.google.com/drive/folders/1yS5EGEMTEV4ip1nyvYB2H2Y7JTNOpa_c)
+- [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/recaptured-images)
+- [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/recaptured-images-iccit-2025)
 
-Kaggle and Hugging Face copies are planned. This section will link to them when they are published.
+The published copy holds 528 originals and 529 recaptures. The paper used 544 of each. One original was missing from the source files, and 15 images per class were left out because they show a private person's name, phone number or address, or a recognisable person. Location data was removed from the files. Retrained models can therefore differ slightly from the results above.
+
+The Canny edge images are not included. The notebooks in `code_canny/` generate them.
 
 ## Authors
 
 Jahidul Islam, Md. Mahbubur Rahman Tusher, Md. Musfiqur Rahman, Sadia Afrin Mou and Soumitro Sarkar.
 
-The first release of this code is at [iamthejahid/recaptured-image-recognition](https://github.com/iamthejahid/recaptured-image-recognition).
+The code was first released by Jahidul Islam.
 
 ## Citation
 
